@@ -39,7 +39,7 @@ jobs:
           compress: false
 
       - name: Archive
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v5
         with:
           name: dist
           path: dist
